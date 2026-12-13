@@ -30,13 +30,21 @@ no issuer is decided.
 now refuses rather than producing an incomplete document — and no
 accounting retention period is set.
 
-⚠ **And one statement that is still live and still wrong**: the service
-terms served by the portal name an entity that no longer operates the
-service. They were deliberately left untouched, because their text is
-served from memory with no archive while each account records the version
-it accepted — editing version 1.0 in place would destroy every existing
-proof of consent. Issuing a corrected version is a legal drafting task, not
-a deployment.
+**13 December 2026 update — service-terms operator.** The portal displays
+Terms 3.0, effective 12 December 2026. Article 1 names **NeoMundi Recherche**,
+RNA W563015824, as the service operator. The earlier-operator finding applied
+to version 1.0; it no longer describes the current terms. Earlier versions
+remain readable to preserve the corresponding acceptances.
+
+Sébastien Favre holds all rights in his original NeoMundi creations and has
+granted the association a written scientific and technical right of use,
+without transferring ownership. Third-party rights and applicable open-source
+licences remain unchanged.
+
+**Still to align:** Article 8 of version 3.0 incorrectly attributes rights
+to the responsible entity; Article 7 overstates non-retention. A new version
+must correct these without rewriting previously accepted texts. This
+documentary update does not activate new production terms.
 
 ## 2. External transfers — measured, and one is confirmed
 

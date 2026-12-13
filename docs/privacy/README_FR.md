@@ -8,6 +8,17 @@
 
 </div>
 
+> **Situation actuelle — 13 décembre 2026.** Les CGU 3.0 du portail
+> nomment NeoMundi Recherche comme exploitant. Sébastien Favre détient les
+> droits sur ses créations NeoMundi et a accordé par écrit à l'association
+> un droit d'usage scientifique et technique, sans transfert de propriété.
+> Les articles relatifs à la propriété et à la conservation des contenus
+> doivent encore être alignés dans une nouvelle version des CGU. Voir
+> [la mise à jour des limites](KNOWN_LIMITATIONS_FR.md#1--déployé--la-limite-qui-commandait-toutes-les-autres-est-levée).
+> Les relevés techniques de novembre ci-dessous sont datés et ne remplacent
+> pas une vérification de la configuration actuelle.
+
+
 ---
 
 > **Version 0.2 · 13 novembre 2026 · provisoire.**

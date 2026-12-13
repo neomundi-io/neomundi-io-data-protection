@@ -8,6 +8,16 @@
 
 </div>
 
+> **Current position — 13 December 2026.** Portal Terms 3.0 name
+> NeoMundi Recherche as operator. Sébastien Favre holds the rights in his
+> original NeoMundi creations and has granted the association a written
+> scientific and technical right of use, without transferring ownership.
+> Ownership and content-retention clauses still require alignment through
+> a new terms version. See [the limitations update](KNOWN_LIMITATIONS.md).
+> The November technical findings below are dated and do not replace
+> verification of the current deployment configuration.
+
+
 ---
 
 > **Version 0.2 · 13 November 2026 · provisional.**

@@ -31,13 +31,23 @@ s'exécuter tant qu'aucun émetteur n'est arrêté.
 pourquoi l'émission refuse désormais plutôt que de produire un document
 incomplet — et aucune durée de conservation comptable n'est fixée.
 
-⚠ **Et une affirmation encore en service, et encore fausse** : les
-conditions de service servies par le portail nomment une entité qui
-n'opère plus le service. Elles ont été délibérément laissées intactes : leur
-texte est servi en mémoire, sans archive, alors que chaque compte enregistre
-la version qu'il a acceptée — modifier la version 1.0 en place détruirait
-toute preuve de consentement existante. En publier une version corrigée est
-un travail de rédaction juridique, pas un déploiement.
+**Mise à jour du 13 décembre 2026 — opérateur des CGU.** Le portail affiche
+les CGU 3.0, en vigueur depuis le 12 décembre 2026 : leur article 1 nomme
+**NeoMundi Recherche**, RNA W563015824, comme exploitant du service. Le
+constat ci-dessus sur l'ancien opérateur concernait la version 1.0 ; il
+ne décrit plus les conditions actuelles. Les versions antérieures restent
+consultables pour préserver les acceptations correspondantes.
+
+Sébastien Favre détient l'intégralité des droits sur ses créations NeoMundi
+et a accordé par écrit à l'association un droit d'usage scientifique et
+technique, sans transfert de propriété. Les droits de tiers et licences
+libres applicables restent inchangés.
+
+**Points encore à aligner :** l'article 8 de la version 3.0 attribue à tort
+les droits à l'entité responsable ; l'article 7 promet trop largement
+l'absence de conservation. Une nouvelle version doit les corriger sans
+réécrire les textes déjà acceptés. Cette mise à jour documentaire ne vaut
+pas activation de nouvelles CGU en production.
 
 ## 2. Transferts externes — mesurés, et l'un est confirmé
 

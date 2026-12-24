@@ -12,12 +12,31 @@
 
 ---
 
+## Which key do I need?
+
+**To try NeoMundi with an existing response, you do not need an AI provider key.** The console uses your NeoMundi trial key. To generate a new response live, you also need a key for your chosen provider.
+
+| Action | What NeoMundi receives | Where does the key go? |
+| --- | --- | --- |
+| Measure in the trial console | The prompt and answer you paste and their lengths | The console sends your NeoMundi key to the API in the `X-API-Key` header. |
+| Export an available receipt | The measurement identifier and export request | The console reuses your NeoMundi key and downloads the file in your browser. |
+| Verify the receipt publicly | The verification identifier | No key required. The console does not upload your file. |
+| Generate a live response | Your prompt, any context you include and your provider key in the `provider_api_key` field | The NeoMundi key authenticates your request. NeoMundi uses the other key to call the provider you choose (§3.2). |
+
+**In the tab.** After automatic activation, the console can keep the trial key in memory for five minutes for the first measurement. If the measurement is saved and eligible for export, a new five-minute window starts for export. The console clears that copy after a successful export, on exit or when the timer expires. **This does not revoke the key.** Copies you made in the clipboard or received by email after manual approval can remain.
+
+**In the portal.** The NeoMundi key record contains a digest, the prefix, the last eight characters and usage data. You can revoke or replace the key. Revocation requests invalidation of the access cache, whose default lifetime is 30 seconds. A revoked record can remain in the portal until [account erasure](DATA_RETENTION.md).
+
+**In logs.** The measurement record has no dedicated field for the provider key. Access refusals can record the reason, key type, route and IP address. Some results contain text excerpts (§1). Never paste keys into text to be measured. The checks did not establish an exact time for clearing the provider key from memory or retention periods for operational logs and provider copies. Keys saved in n8n or an MCP host also depend on that application's settings.
+
+*Checked on 24 December 2026 through source review and synthetic tests covering the trial flow, masking of recognised key formats and the tested outputs. External retention practices require separate verification.*
+
 ## 1. Categories
 
 | Category | What it is | Where it lives |
 |---|---|---|
 | **Account data** | email, name, postal address, VAT number, phone, language | portal database |
-| **Credentials** | password hash, API keys, reset tokens | portal database |
+| **Credentials** | password hash, API key digests and identifying fragments, reset tokens | portal database |
 | **Submitted content** | the prompt, the response, and any documents attached for grounding | see §3 — handling differs per path |
 | **Measurement results** | scores, decisions, reasoning, and **designated excerpts of the response** | measurement database |
 | **Accounting records** | invoices, wallets, transactions, transfers | portal database |

@@ -12,12 +12,31 @@
 
 ---
 
+## Clés API selon votre usage
+
+**Pour essayer NeoMundi avec une réponse existante, vous n’avez besoin d’aucune clé de fournisseur d’IA.** La console utilise votre clé d’essai NeoMundi. Pour générer une nouvelle réponse en direct, il faut aussi la clé du fournisseur choisi.
+
+| Votre action | Ce que reçoit NeoMundi | Où va la clé ? |
+| --- | --- | --- |
+| Mesurer dans la console d’essai | La question et la réponse que vous collez, ainsi que leurs longueurs | La console transmet la clé NeoMundi à l’API dans l’en-tête `X-API-Key`. |
+| Exporter une preuve disponible | L’identifiant de la mesure et la demande d’export | La console réutilise la clé NeoMundi. Le navigateur télécharge le fichier. |
+| Vérifier publiquement la preuve | L’identifiant de vérification | Aucune clé. La console ne renvoie pas votre fichier. |
+| Générer une réponse en direct | Votre demande, son contexte éventuel et la clé du fournisseur dans le champ `provider_api_key` | La clé NeoMundi authentifie la requête. NeoMundi utilise l’autre clé pour appeler le fournisseur choisi (§3.2). |
+
+**Dans l’onglet.** Après activation automatique, la console peut garder la clé d’essai en mémoire pendant cinq minutes pour la première mesure. Si celle-ci est enregistrée et permet un export, un nouveau délai de cinq minutes commence pour l’export. La console efface cette copie après l’export réussi, à la sortie ou à l’expiration du délai. **Cela ne révoque pas la clé.** Une copie que vous avez faite dans le presse-papiers ou reçue par courriel après validation manuelle peut subsister.
+
+**Dans le portail.** La fiche de la clé NeoMundi contient son empreinte, son préfixe, ses huit derniers caractères et des données d’usage. Vous pouvez la révoquer ou la renouveler. La révocation déclenche une demande d’invalidation du cache d’accès, dont la durée par défaut est de 30 secondes. Une fiche révoquée peut rester dans le portail jusqu’à l’[effacement du compte](DATA_RETENTION_FR.md#2-ce-qui-est-effacé).
+
+**Dans les journaux.** Le relevé de mesure ne prévoit aucun champ pour la clé du fournisseur. Les refus d’accès peuvent laisser une trace du motif, du type de clé, de la route et de l’adresse IP. Certains résultats conservent des extraits de texte (§1). Ne collez jamais de clé dans le texte à mesurer. Les contrôles ne permettent pas de fixer un délai précis d’effacement en mémoire de la clé fournisseur, ni une durée de conservation des journaux techniques ou des copies chez le fournisseur. Les clés enregistrées dans n8n ou votre application MCP dépendent aussi de ses propres réglages.
+
+*Contrôle du 24 décembre 2026 effectué sur le code et avec des données fictives. Il couvre le parcours d’essai, le masquage de formats de clés reconnus et les sorties testées. La conservation dans les systèmes externes reste à vérifier séparément.*
+
 ## 1. Catégories
 
 | Catégorie | Ce dont il s'agit | Où elle réside |
 |---|---|---|
 | **Données de compte** | courriel, nom, adresse postale, numéro de TVA, téléphone, langue | base du portail |
-| **Identifiants d'accès** | empreinte du mot de passe, clés API, jetons de réinitialisation | base du portail |
+| **Identifiants d'accès** | empreinte du mot de passe, empreintes, préfixes et huit derniers caractères des clés API, jetons de réinitialisation | base du portail |
 | **Contenu soumis** | l'invite, la réponse, et les documents joints pour l'ancrage | voir §3 — le traitement diffère selon le chemin |
 | **Résultats de mesure** | scores, décisions, raisonnement, et **extraits désignés de la réponse** | base de mesure |
 | **Pièces comptables** | factures, portefeuilles, transactions, virements | base du portail |

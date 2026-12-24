@@ -140,7 +140,7 @@ elle sert précisément.
 | **L'empreinte du journal d'audit** | pseudonymisée, conservée — §5 |
 | **Les contrats signés** | les altérer invaliderait la signature |
 | **Les fichiers hors base de données** | atteints par une procédure d'exploitation, pas par ce code |
-| **Les sauvegardes de base** | elles expirent d'elles-mêmes, **sous 14 jours** |
+| **Les sauvegardes de base** | La suppression du compte laisse les sauvegardes existantes intactes. La durée de conservation de chaque copie dépend des règles de son lieu de stockage. |
 | **Un fournisseur que vous avez choisi** | la relation est la vôtre — voir [`SUBPROCESSORS_FR.md`](SUBPROCESSORS_FR.md) |
 
 🔴 **Nous n'affirmons pas que l'effacement est complet.** Six surfaces

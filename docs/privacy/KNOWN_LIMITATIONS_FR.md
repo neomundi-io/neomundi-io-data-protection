@@ -138,7 +138,7 @@ la durée et l'entité qui la porte.
 | **Empreinte du journal d'audit** | **pseudonymisation, pas anonymisation** — condensat non salé d'un identifiant peu entropique |
 | **Contrats signés** | structurelle : les altérer détruit leur valeur probante |
 | **Fichiers hors base de données** | atteints par une procédure d'exploitation qui **ne fait pas partie** de ce code |
-| **Sauvegardes** | expirent sous 14 jours ; un effacement ne s'y propage pas avant |
+| **Sauvegardes** | Supprimer un compte n’efface pas les sauvegardes existantes. Nous n’avons pas vérifié de délai de suppression commun à toutes les copies locales et externes. |
 | **Un fournisseur que vous avez choisi** | entièrement hors de notre portée — voir [`SUBPROCESSORS_FR.md`](SUBPROCESSORS_FR.md) §3 |
 
 **Ce qui lèverait ces limites :** pour les deux premières, une décision sur

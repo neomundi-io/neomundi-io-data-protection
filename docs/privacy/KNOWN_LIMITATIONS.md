@@ -133,7 +133,7 @@ and the entity that carries it.
 | **Audit fingerprint** | **pseudonymisation, not anonymisation** — an unsalted digest of a low-entropy identifier |
 | **Signed contracts** | structural: altering them destroys their evidential value |
 | **Files outside the database** | reached by an operational procedure that is **not** part of this code |
-| **Backups** | expire within 14 days; an erasure does not propagate into them before that |
+| **Backups** | Account deletion does not erase existing backups. We have not verified a single deletion deadline for all local and external copies. |
 | **A provider you chose** | outside our reach entirely — see [`SUBPROCESSORS.md`](SUBPROCESSORS.md) §3 |
 
 **What would close these:** for the first two, a decision on whether the

@@ -134,7 +134,7 @@ exactly what it is for.
 | **The audit fingerprint** | pseudonymised, retained — §5 |
 | **Signed contracts** | altering them would invalidate the signature |
 | **Files outside the database** | reached by an operational procedure, not by this code |
-| **Database backups** | they expire on their own, **within 14 days** |
+| **Database backups** | Deleting an account leaves existing backups unchanged. How long a copy remains depends on the retention rules for its storage location. |
 | **A provider you chose yourself** | the relationship is yours — see [`SUBPROCESSORS.md`](SUBPROCESSORS.md) |
 
 🔴 **We do not claim erasure is complete.** Six surfaces fall outside what

@@ -38,20 +38,19 @@
 | **Account data** | email, name, postal address, VAT number, phone, language | portal database |
 | **Credentials** | password hash, API key digests and identifying fragments, reset tokens | portal database |
 | **Submitted content** | the prompt, the response, and any documents attached for grounding | see §3 — handling differs per path |
-| **Measurement results** | scores, decisions, reasoning, and **designated excerpts of the response** | measurement database |
+| **Measurement results** | scores, decisions, explanations and, depending on the analysis, quotations and excerpts from responses or documents | measurement database |
 | **Accounting records** | invoices, wallets, transactions, transfers | portal database |
 | **Technical logs** | request identifiers, timings, error states | server logs |
 
-🔴 **Measurement results are not purely numeric.** When the factuality
-evaluator designates a passage as suspect, that passage is stored verbatim,
-bounded to **10 excerpts of at most 200 characters**.
+An excerpt can reproduce a short text in full. Avoid sending secrets or
+personal data that the measurement does not require.
 
 ⚠ A measurement on 927 real responses found that **720 of them carried such
 excerpts**, and that **69.6%** of those excerpts came from a mechanical
 fallback that copied the first three sentences of the response whenever the
 evaluator had designated nothing. **That fallback has been removed** — see
 [`DATA_RETENTION.md`](DATA_RETENTION.md) §4. **Deployed on 13 November
-2026** — the field now returns an empty list at every score.
+2026**. This finding applies only to that fallback.
 
 ## 2. Purposes
 
@@ -60,7 +59,8 @@ evaluator had designated nothing. **That fallback has been removed** — see
 | Operating the measurement service | submitted content, account data |
 | Authentication and quota enforcement | credentials, account data |
 | Keeping pre-existing accounting records | account data, accounting records |
-| **Scientific qualification of the measurements** | measurement results |
+| Traceability and verification of evidence | measurement results and metadata |
+| NeoMundi research campaigns | exchanges produced for those experiments |
 | Security and abuse investigation | technical logs |
 
 ⚠ **No invoicing is currently carried out.** The purpose above is the
@@ -69,8 +69,11 @@ activity: since 13 November 2026 the running service **refuses** to issue an
 invoice while no issuer is settled, rather than emitting an incomplete
 accounting document.
 
-The scientific purpose is the reason measurement results are **not** deleted
-with an account. See [`DATA_RETENTION.md`](DATA_RETENTION.md) §3.
+Where its protocol requires it, NeoMundi may retain full prompts and responses
+from its own experiments to reproduce and verify the results. This purpose
+does not authorise adding third-party exchanges to that corpus or publishing
+them. Using the service or a public assistant does not enrol anyone in those
+campaigns. See [`DATA_RETENTION.md`](DATA_RETENTION.md) §3.
 
 ## 3. Flows — the distinction that matters most
 

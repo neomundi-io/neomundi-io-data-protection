@@ -36,9 +36,9 @@ not deleting it stops the cascade.
 
 | Tier | Treatment | Basis |
 |---|---|---|
-| **Personal data** | **erased, always** | nothing requires retention |
+| **Profile data** | **erased as described in §2** | account closure |
 | **Accounting records** | **retained, intact** | legal retention obligation |
-| **Measurement results** | **retained, de-linked** | documented scientific purpose |
+| **Measurement results** | **retained** (§3.2) | traceability and verification of evidence |
 
 ## 2. What is erased
 
@@ -53,7 +53,7 @@ not deleting it stops the cascade.
 | **Usage events** | deleted |
 | **Password-reset tokens** | deleted |
 | Promotional-code uses | deleted |
-| Pending registration record | anonymised, and its link to the account cut |
+| Pending registration record | contact details and account reference removed |
 
 🔴 **Sessions are refused.** Two independent locks: a status check on every
 bearer path *and* on token refresh, backed by the database; and invalidation
@@ -84,21 +84,20 @@ keeping is reversible, destroying is not.
 
 ### 3.2 Measurement results
 
-Measurement results are **not** deleted with an account. Destroying them
-would destroy the corpus the measurements exist to constitute.
+Closing an account requires action by our team. It does not erase the
+measurements or any excerpts they contain. There is no uniform automatic
+deletion period. Future access to results is not guaranteed. Keep your
+own copy of exported evidence.
 
-What changed is the link: the registration record is anonymised and its
-account reference cleared, so the join that used to lead from a retained
-excerpt back to a named person is broken.
+The procedure removes contact details and the account reference from the
+pending registration record. **That does not make measurements anonymous.**
+An excerpt or other retained data may still identify a person.
 
-⚠ **This is de-linking, not anonymisation.** The records remain personal
-data under the GDPR, retained on a documented basis.
+## 4. Excerpts from responses or documents
 
-## 4. Excerpts of your response
-
-A measurement may store **designated** excerpts of the response — at most
-**10**, of at most **200 characters** each. Never the prompt. Never the
-whole response.
+Depending on the analysis, results may include excerpts from responses or
+documents, quotations and explanations. An excerpt can reproduce a short
+text in full.
 
 A mechanical fallback used to copy the **first three sentences of the
 response** whenever the evaluator had designated nothing. On 927 real
@@ -130,7 +129,7 @@ exactly what it is for.
 
 | Surface | Why |
 |---|---|
-| **Measurement records** | retained deliberately, de-linked — §3.2 |
+| **Measurement records** | retained as described in §3.2 |
 | **The audit fingerprint** | pseudonymised, retained — §5 |
 | **Signed contracts** | altering them would invalidate the signature |
 | **Files outside the database** | reached by an operational procedure, not by this code |

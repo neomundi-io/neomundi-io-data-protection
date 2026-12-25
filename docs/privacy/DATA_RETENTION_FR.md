@@ -6,13 +6,9 @@
 
 </div>
 
-> **V0.5 · 14 novembre 2026 · provisoire.**
->
-> 🟢 **Tout ce qui figure aux sections 2 à 5 est DÉPLOYÉ.** La production
-> sert la révision `fc5fadd9d212…` depuis le 13 novembre 2026, vérifiée sur
-> les conteneurs en service. Les versions 0.1 et 0.2 de cette page disaient
-> le contraire, et le disaient à dessein : le comportement était alors
-> fusionné mais pas en service.
+> **Périmètre du contrôle historique.** Le 13 novembre 2026, la vérification
+> des conteneurs en service portait sur la révision `fc5fadd9d212…`.
+> Ce constat décrit la version examinée à cette date.
 
 ---
 
@@ -37,11 +33,16 @@ la supprimer arrête la cascade.
 
 | Strate | Traitement | Fondement |
 |---|---|---|
-| **Données personnelles** | **effacées, toujours** | rien ne les retient |
+| **Données du profil** | **effacées selon le §2** | fermeture du compte |
 | **Pièces comptables** | **conservées, intactes** | obligation légale de conservation |
-| **Résultats de mesure** | **conservés, dé-liés** | finalité scientifique documentée |
+| **Résultats de mesure** | **conservés** (§3.2) | traçabilité et vérification des preuves |
 
 ## 2. Ce qui est effacé
+
+Le tableau décrit la clôture standard effectuée par un administrateur.
+La neutralisation d’un compte de test interne suit un traitement distinct.
+Elle peut conserver les événements d’usage et les références aux clés
+révoquées nécessaires pour relier ces usages aux mesures.
 
 | Donnée | Traitement |
 |---|---|
@@ -54,7 +55,7 @@ la supprimer arrête la cascade.
 | **Événements d'usage** | supprimés |
 | **Jetons de réinitialisation de mot de passe** | supprimés |
 | Usages de codes promotionnels | supprimés |
-| Dossier d'inscription en attente | anonymisé, et son lien au compte coupé |
+| Dossier d'inscription en attente | coordonnées retirées et référence au compte effacée |
 
 🔴 **Les sessions sont refusées.** Deux verrous indépendants : un contrôle
 de statut sur toutes les routes porteuses *et* sur le rafraîchissement de
@@ -88,22 +89,21 @@ ne l'est pas.
 
 ### 3.2 Les résultats de mesure
 
-Les résultats de mesure ne sont **pas** supprimés avec un compte. Les
-détruire détruirait le corpus que les mesures existent pour constituer.
+La fermeture du compte nécessite l’intervention de notre équipe. Elle
+n’efface pas les mesures et leurs éventuels extraits. Aucun délai uniforme
+de suppression automatique n’est établi. L’accès ultérieur aux résultats
+n’est pas garanti. Conservez votre exemplaire des preuves exportées.
 
-Ce qui change, c'est le lien : le dossier d'inscription est anonymisé et sa
-référence au compte effacée, de sorte que la jointure qui menait d'un
-extrait conservé à une personne nommée est rompue.
+La procédure retire les coordonnées du dossier d’inscription en attente et
+efface sa référence au compte. **Les mesures ne sont pas pour autant
+anonymes.** Un extrait ou une autre donnée conservée peut encore permettre
+d’identifier une personne.
 
-⚠ **C'est une dé-liaison, pas une anonymisation.** Ces enregistrements
-restent des données personnelles au sens du RGPD, conservées sur une base
-documentée.
+## 4. Les extraits de réponses ou de documents
 
-## 4. Les extraits de votre réponse
-
-Une mesure peut conserver des extraits **désignés** de la réponse — **10**
-au plus, de **200 caractères** au plus chacun. Jamais l'invite. Jamais la
-réponse entière.
+Selon l’analyse, les résultats peuvent contenir des extraits de réponses ou
+de documents, des citations et des explications. Un extrait peut reproduire
+un texte court en entier.
 
 Un repli mécanique recopiait les **trois premières phrases de la réponse**
 dès que l'évaluateur n'avait rien désigné. Sur 927 réponses réelles, ce
@@ -136,7 +136,7 @@ elle sert précisément.
 
 | Surface | Pourquoi |
 |---|---|
-| **Les enregistrements de mesure** | conservés délibérément, dé-liés — §3.2 |
+| **Les enregistrements de mesure** | conservés selon le §3.2 |
 | **L'empreinte du journal d'audit** | pseudonymisée, conservée — §5 |
 | **Les contrats signés** | les altérer invaliderait la signature |
 | **Les fichiers hors base de données** | atteints par une procédure d'exploitation, pas par ce code |

@@ -6,9 +6,9 @@
 
 </div>
 
-> **V0.5 · 14 novembre 2026 · provisoire.** Lisez d'abord
-> [`README_FR.md`](README_FR.md), en particulier la distinction entre
-> **fusionné** et **déployé**.
+> Lisez d’abord [`README_FR.md`](README_FR.md), en particulier la distinction
+> entre **fusionné** et **déployé**. Chaque contrôle daté porte sur la
+> configuration examinée à cette date.
 
 ---
 
@@ -38,21 +38,19 @@
 | **Données de compte** | courriel, nom, adresse postale, numéro de TVA, téléphone, langue | base du portail |
 | **Identifiants d'accès** | empreinte du mot de passe, empreintes, préfixes et huit derniers caractères des clés API, jetons de réinitialisation | base du portail |
 | **Contenu soumis** | l'invite, la réponse, et les documents joints pour l'ancrage | voir §3 — le traitement diffère selon le chemin |
-| **Résultats de mesure** | scores, décisions, raisonnement, et **extraits désignés de la réponse** | base de mesure |
+| **Résultats de mesure** | scores, décisions, explications et, selon l’analyse, citations et extraits de réponses ou de documents | base de mesure |
 | **Pièces comptables** | factures, portefeuilles, transactions, virements | base du portail |
 | **Journaux techniques** | identifiants de requête, durées, états d'erreur | journaux serveur |
 
-🔴 **Les résultats de mesure ne sont pas purement numériques.** Lorsque
-l'évaluateur de factualité désigne un passage comme suspect, ce passage est
-conservé **verbatim**, borné à **10 extraits de 200 caractères au plus**.
+Un extrait peut reproduire un texte court en entier. Évitez de transmettre
+des secrets ou des données personnelles inutiles à la mesure.
 
 ⚠ Une mesure sur 927 réponses réelles a établi que **720 d'entre elles
 portaient de tels extraits**, et que **69,6 %** de ces extraits provenaient
 d'un repli mécanique recopiant les trois premières phrases de la réponse dès
 que l'évaluateur n'avait rien désigné. **Ce repli a été retiré** — voir
 [`DATA_RETENTION_FR.md`](DATA_RETENTION_FR.md) §4. **Déployé le
-13 novembre 2026** — le champ renvoie désormais une liste vide à tous les
-scores.
+13 novembre 2026**. Ce constat concerne uniquement ce mécanisme de repli.
 
 ## 2. Finalités
 
@@ -61,7 +59,8 @@ scores.
 | Faire fonctionner le service de mesure | contenu soumis, données de compte |
 | Authentification et application des quotas | identifiants, données de compte |
 | Conservation des pièces comptables antérieures | données de compte, pièces comptables |
-| **Qualification scientifique des mesures** | résultats de mesure |
+| Traçabilité et vérification des preuves | résultats de mesure et métadonnées |
+| Campagnes scientifiques de NeoMundi | échanges produits pour ces expériences |
 | Sécurité et enquête sur les abus | journaux techniques |
 
 ⚠ **Aucune facturation n'est actuellement effectuée.** La finalité
@@ -71,8 +70,11 @@ service en fonctionnement **refuse** d'émettre une facture tant qu'aucun
 émetteur n'est arrêté, plutôt que de produire une pièce comptable
 incomplète.
 
-La finalité scientifique est la raison pour laquelle les résultats de mesure
-ne sont **pas** supprimés avec un compte. Voir
+Lorsque son protocole le nécessite, NeoMundi peut conserver les questions et
+réponses intégrales de ses propres expériences pour reproduire et vérifier
+les résultats. Cette finalité n’autorise pas à verser les échanges de tiers
+dans ce corpus ni à les publier. L’utilisation du service ou d’un assistant
+public ne vaut pas participation à ces campagnes. Voir
 [`DATA_RETENTION_FR.md`](DATA_RETENTION_FR.md) §3.
 
 ## 3. Flux — la distinction qui compte le plus

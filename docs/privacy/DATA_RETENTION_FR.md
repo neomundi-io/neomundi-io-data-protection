@@ -6,13 +6,9 @@
 
 </div>
 
-> **V0.5 · 14 novembre 2026 · provisoire.**
->
-> 🟢 **Tout ce qui figure aux sections 2 à 5 est DÉPLOYÉ.** La production
-> sert la révision `fc5fadd9d212…` depuis le 13 novembre 2026, vérifiée sur
-> les conteneurs en service. Les versions 0.1 et 0.2 de cette page disaient
-> le contraire, et le disaient à dessein : le comportement était alors
-> fusionné mais pas en service.
+> **Périmètre du contrôle historique.** Le 13 novembre 2026, la vérification
+> des conteneurs en service portait sur la révision `fc5fadd9d212…`.
+> Ce constat décrit la version examinée à cette date.
 
 ---
 
@@ -42,6 +38,11 @@ la supprimer arrête la cascade.
 | **Résultats de mesure** | **conservés** (§3.2) | traçabilité et vérification des preuves |
 
 ## 2. Ce qui est effacé
+
+Le tableau décrit la clôture standard effectuée par un administrateur.
+La neutralisation d’un compte de test interne suit un traitement distinct.
+Elle peut conserver les événements d’usage et les références aux clés
+révoquées nécessaires pour relier ces usages aux mesures.
 
 | Donnée | Traitement |
 |---|---|

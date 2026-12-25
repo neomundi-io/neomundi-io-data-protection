@@ -6,9 +6,9 @@
 
 </div>
 
-> **V0.5 · 14 November 2026 · provisional.** Read
-> [`README.md`](README.md) first — in particular the distinction between
-> **merged** and **deployed**.
+> Read [`README.md`](README.md) first, especially the distinction between
+> **merged** and **deployed** changes. Each dated check covers the
+> configuration examined at that time.
 
 ---
 

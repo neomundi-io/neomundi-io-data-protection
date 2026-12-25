@@ -6,9 +6,9 @@
 
 </div>
 
-> **V0.5 · 14 novembre 2026 · provisoire.** Lisez d'abord
-> [`README_FR.md`](README_FR.md), en particulier la distinction entre
-> **fusionné** et **déployé**.
+> Lisez d’abord [`README_FR.md`](README_FR.md), en particulier la distinction
+> entre **fusionné** et **déployé**. Chaque contrôle daté porte sur la
+> configuration examinée à cette date.
 
 ---
 

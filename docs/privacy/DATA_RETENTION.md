@@ -6,12 +6,9 @@
 
 </div>
 
-> **V0.5 · 14 November 2026 · provisional.**
->
-> 🟢 **Everything in sections 2 to 5 is DEPLOYED.** Production serves
-> revision `fc5fadd9d212…` since 13 November 2026, verified on the running
-> containers. Versions 0.1 and 0.2 of this page said otherwise, and said so
-> deliberately — the behaviour was then merged but not live.
+> **Scope of the historical check.** On 13 November 2026, the check of the
+> running containers covered revision `fc5fadd9d212…`. This finding describes
+> the version examined on that date.
 
 ---
 
@@ -41,6 +38,11 @@ not deleting it stops the cascade.
 | **Measurement results** | **retained** (§3.2) | traceability and verification of evidence |
 
 ## 2. What is erased
+
+This table describes standard account closure by an administrator.
+Disabling an internal test account follows a separate process. It may
+preserve usage events and references to revoked keys needed to link
+those events to measurements.
 
 | Data | Treatment |
 |---|---|
